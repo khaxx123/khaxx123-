@@ -30,7 +30,7 @@
 
 | &nbsp;🎯&nbsp; **Focus** &nbsp; | Data Analytics &nbsp;·&nbsp; AI Engineering &nbsp;·&nbsp; Wind Energy Analytics |
 |:---|:---|
-| &nbsp;🚀&nbsp; **Building** &nbsp; | Hawk3ye — AI-driven wind farm preconstruction surveying |
+| &nbsp;🚀&nbsp; **Building** &nbsp; | Hawk3ye — AI-driven wind farm preconstruction surveying and Wind Power Prediction system using CNN LSTM|
 | &nbsp;🎓&nbsp; **CGPA** &nbsp; | 8.99 / 10 &nbsp;·&nbsp; Department Topper &nbsp;·&nbsp; Sri Sairam Engineering College |
 | &nbsp;📍&nbsp; **Based in** &nbsp; | Chennai, India 🇮🇳 |
 | &nbsp;💌&nbsp; **Open to** &nbsp; | Internships &nbsp;·&nbsp; Research Collaborations &nbsp;·&nbsp; Analytics & AI Roles |
@@ -213,12 +213,9 @@ Additional data analytics, machine learning, and automation projects, with code 
 
 | &nbsp; | Achievement | Year |
 |:---:|---|:---:|
-| 🥇 | **All India Rank 5** — aBAJA SAEINDIA Business Presentation | 2025 |
-| 🏆 | **1st Prize ₹3,000** — MECHGUST 2K26 National Technical Symposium | 2026 |
 | 🎓 | **Google Data Analytics Professional Certificate** — Coursera | 2025 |
 | 🐍 | **OpenEDG Python Professional Certificate** — OpenEDG Institute | 2024 |
-| 📊 | **Microsoft Power BI PL-300** — In Progress | 2025 |
-| ⚡ | **IEEE-HKN Member** — International EE & CS Honour Society | 2025 |
+| ⚡ | **IEEE-HKN Member** — IEEE Honour Society | 2025 |
 
 </div>
 
