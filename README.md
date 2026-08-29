@@ -1,16 +1,14 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0,3d0020,40,8b1a4a,70,c2185b,100,f48fb1&height=260&section=header&text=Khahini%20Boopathi&fontSize=58&fontColor=ffffff&fontAlignY=45&desc=Data%20Analyst%20%C2%B7%20AI%20Engineer%20%C2%B7%20Vibe%20Coder&descAlignY=65&descColor=ffe0ec&animation=twinkling" />
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1200&color=F48FB1&center=true&vCenter=true&width=680&lines=Turning+raw+data+into+decisions+%F0%9F%93%8A;Building+AI-powered+systems+from+scratch+%E2%9A%99%EF%B8%8F;Vibe+coding+late+into+the+night+%F0%9F%8C%99;EY+Data+Analyst+Intern+%E2%80%9925+%7C+IEEE-HKN+Member;Pre-Final+Year+%40+Sri+Sairam+Engineering+College)](https://git.io/typing-svg)
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0,3d0020,40,8b1a4a,70,c2185b,100,f48fb1&height=260&section=header&text=Khahini%20Boopathi&fontSize=58&fontColor=ffffff&fontAlignY=45&desc=Data%20Analyst%20%C2%B7%20AI%20Engineer%20%C2%B7%20Mechanical%20Engineering&descAlignY=65&descColor=ffe0ec&animation=twinkling" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1a0a12?style=flat-square&logo=linkedin&logoColor=f48fb1)](https://www.linkedin.com/in/khahiniboopathi6/)&nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-1a0a12?style=flat-square&logo=gmail&logoColor=f48fb1)](mailto:khahini.off.216@gmail.com)&nbsp;
-[![HackerRank](https://img.shields.io/badge/HackerRank-1a0a12?style=flat-square&logo=hackerrank&logoColor=f48fb1)](https://www.hackerrank.com/profile/khaxxx216)&nbsp;
-[![Kaggle](https://img.shields.io/badge/Kaggle-1a0a12?style=flat-square&logo=kaggle&logoColor=f48fb1)](https://www.kaggle.com/khahiniboopathi)&nbsp;
-[![LeetCode](https://img.shields.io/badge/LeetCode-1a0a12?style=flat-square&logo=leetcode&logoColor=f48fb1)](https://leetcode.com/u/khah1n1/)
+ 
+ 
+ 
+ 
+
 
 <br/>
 
@@ -18,219 +16,190 @@
 
 </div>
 
-<br/>
-
----
-
 <div align="center">
 
-### &nbsp;` 🌸 Data Analyst · AI Engineer · Vibe Coder `&nbsp;
-
-<br/>
-
-| &nbsp;🎯&nbsp; **Focus** &nbsp; | Data Analytics &nbsp;·&nbsp; AI Engineering &nbsp;·&nbsp; Vibe Coding |
-|:---|:---|
-| &nbsp;🚀&nbsp; **Building** &nbsp; | Hawk3ye 🚁 &nbsp;+&nbsp; late-night vibe projects 🎧 |
-| &nbsp;🎓&nbsp; **CGPA** &nbsp; | 9.02 / 10 &nbsp;·&nbsp; Department Topper &nbsp;·&nbsp; Sri Sairam Engineering College |
-| &nbsp;📍&nbsp; **Based in** &nbsp; | Chennai, India 🇮🇳 |
-| &nbsp;💌&nbsp; **Open to** &nbsp; | Internships &nbsp;·&nbsp; Collabs &nbsp;·&nbsp; Cool builds |
+Data Analyst · AI Engineer · Mechanical Engineering
 
 </div>
 
-<br/>
+About Me
 
----
+I'm a final-year Mechanical Engineering student at Sri Sairam Engineering College with a strong focus on data analytics, AI/ML, and engineering systems.
 
-## 🌸 &nbsp;About Me
+I work with Python, SQL, Pandas, NumPy, Excel, Power BI, and machine-learning workflows to turn raw data into useful analysis, forecasts, and engineering decisions. My recent work spans renewable-energy analytics, wind-power forecasting, UAV-based surveying, and autonomous vehicle systems.
 
-I'm a **pre-final year Mechanical Engineering student** who fell headfirst into the world of **data and AI** — and never looked back.
+I've gained industry experience through internships at Fourth Partner Energy and Ernst & Young, and research experience at NIT Tiruchirappalli. Alongside technical work, I have led multidisciplinary engineering teams and represented my college at national-level competitions.
 
-My thing is finding patterns in messy data, building dashboards that actually tell a story, and lately — **vibe coding**: spinning up projects late at night with good music and a problem worth solving.
+I'm particularly interested in opportunities where data, AI, and real-world engineering problems intersect.
 
-I interned at **EY** analysing multi-state renewable energy datasets, built research at **NIT-Tiruchirappalli**, and currently lead **Hawk3ye** — an AI-drone surveying system for wind farms. I also captained the **first all-women autonomous vehicle team** at aBAJA SAEINDIA 2025 to **All India Rank 5**.
+Professional Experience
 
-I'm at the intersection of **data analytics**, **AI engineering**, and **real-world systems** — and that's exactly where I want to be.
+Wind Resource Assessment & Data Analytics Intern
 
-<br/>
+Fourth Partner Energy Pvt. Ltd., Chennai · Jun – Jul 2026
 
----
+Built an IEC-aligned data-quality pipeline to validate 124K+ met-mast sensor records at 10-minute resolution.
 
-## 🌸 &nbsp;Work Experience
+Analysed turbine blade and generator performance across 3 rotor types to support turbine selection.
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+Used Windographer and spreadsheet-based analysis for energy-yield and site-suitability assessment of the 50 MW Ramankoppa and Amreli projects.
 
-#### 🏢 &nbsp;EY (Ernst & Young) · Delhi
-**Data Analyst Intern** &nbsp;|&nbsp; `Jun – Aug 2025`
+Python Data Quality Wind Energy Windographer Excel
 
-- Built a Python **Solar Energy Calculator** automating feasibility scoring across Assam, Odisha & Goa — ~60% faster than manual workflows
-- Analysed **50+ land parcels** using DPR analytics, land suitability scoring & performance benchmarking
-- Produced structured reports adopted in client-facing EY deliverables
+Data Analyst Intern
 
-`Python` &nbsp;`Excel` &nbsp;`Power BI` &nbsp;`Data Modeling`
+Ernst & Young LLP, Delhi · Jun – Aug 2025
 
-</td>
-<td width="50%" valign="top">
+Built a Python-based solar-energy analytics tool using Pandas and NumPy across 12 months of data.
 
-#### 🏛️ &nbsp;NIT Tiruchirappalli · Remote
-**Research Intern** &nbsp;|&nbsp; `Jun 2024`
+Quantified ₹21M+ in annual savings through energy-use analysis.
 
-- Built **DisasterText-Insight** — end-to-end data pipeline classifying disaster tweets for emergency response
-- Full pipeline: data collection → feature engineering → modelling → evaluation
-- Published reproducible codebase on GitHub
+Identified approximately 33% seasonal variation in energy consumption.
 
-`Python` &nbsp;`Scikit-learn` &nbsp;`Pandas` &nbsp;`Data Pipelines`
+Supported renewable-energy reporting using financial, project, and contract data.
 
-</td>
-</tr>
-</table>
+Python Pandas NumPy Excel Renewable Energy Analytics
 
-<br/>
+Student Intern — NLP & Machine Learning
 
----
+National Institute of Technology, Tiruchirappalli · Jun 2024
 
-## 🌸 &nbsp;Projects
+Developed a disaster-text analysis pipeline using Python, Scikit-learn, TF-IDF, and Cosine Similarity.
 
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+Implemented text preprocessing and message categorization.
 
-#### 🚁 &nbsp;Hawk3ye
-`Team Lead · 2025–Present`
+Containerized the workflow with Docker for reproducible deployment.
 
-AI-driven drone-based **wind farm preconstruction surveying** system. Multi-sensor aerial data fusion for site feasibility scoring — aligned with UN SDG 7.
+Python Scikit-learn NLP Docker
 
-- Terrain mapping, obstacle classification, site scoring
-- Coordinating a 5-member cross-functional team
-- ~70% reduction in manual survey effort (projected)
+Research & Projects
 
-`Python` &nbsp;`Computer Vision` &nbsp;`Geospatial Analytics`
+Deep Learning-Based Wind Power Forecasting
 
-</td>
-<td width="50%" valign="top">
+IEEE HKN International Conference 2026 · 2025 – 2026
 
-#### 🏎️ &nbsp;aBAJA SAEINDIA 2025
-`Captain · All India Rank 5`
+Designed a CNN-LSTM model with a four-stage preprocessing pipeline for a 4-year, 15-minute-resolution wind-farm dataset.
 
-Captained the **first-ever all-women autonomous vehicle team** at a national SAEINDIA competition — 25 members, full system integration.
+Reduced nMAE by 18–23% versus persistence and 9–14% versus standalone LSTM.
 
-- Static Systems Lead: BOM, cost reports, design validation
-- Radar-based autonomous perception (Stärken Radar)
-- **AIR 5** in Business Presentation
+Added Monte Carlo Dropout for uncertainty estimation.
 
-`Autonomous Systems` &nbsp;`Radar` &nbsp;`Systems Engineering`
+Python Deep Learning CNN-LSTM Time Series Forecasting
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+Hawk3ye — AI Wind Farm Preconstruction Surveying
 
-#### 🏛️ &nbsp;UIDAI Data Hackathon 2026
-`National Level · 2026`
+Team Lead · 2025 – Present
 
-Large-scale analysis of government identity datasets to surface policy-relevant trends under real-world competition constraints.
+Built an OpenCV UAV-imagery workflow using Structure-from-Motion and SIFT/ORB features to reconstruct terrain and orthomosaics.
 
-- Preprocessing pipeline: missing values, outlier detection, normalisation
-- Statistical modeling + interactive visualisations
-- Reproducible report + code on GitHub
+Applied wind-shear, slope, land-use, and setback analytics to rank turbine placements.
 
-`Python` &nbsp;`Pandas` &nbsp;`NumPy` &nbsp;`Data Viz`
+Generated structured survey outputs to support wind-farm preconstruction assessment.
 
-</td>
-<td width="50%" valign="top">
+Python OpenCV Computer Vision UAV Geospatial Analytics
 
-#### 🎧 &nbsp;Vibe Coding Projects
-`Ongoing · 2025–Present`
+Autonomous aBAJA SAEINDIA — Team Sairam Zenith Motors
 
-Late-night builds. Good music. Real problems.
+Captain → Team Manager · 2025 – Present
 
-A growing collection of personal projects — dashboards, AI tools, automation scripts, and whatever catches my attention at 11pm.
+Led a 25-member multidisciplinary team across autonomous vehicle development, technical validation, and competition execution.
 
-> *"I don't always plan the project. Sometimes I just start and see where the data takes me."*
+Worked with radar, cameras, sensors, and ROS 2 concepts for autonomous braking and perception.
 
-`Anything` &nbsp;`Everything` &nbsp;`Vibes`
+Achieved Overall Rank 12 and All India Rank 5 in Business Presentation at aBAJA SAEINDIA 2025.
 
-[![View Repos →](https://img.shields.io/badge/View_Repos-1a0a12?style=flat-square&logo=github&logoColor=f48fb1)](https://github.com/khaxx123)
+Autonomous Systems Radar Computer Vision ROS 2 Systems Engineering
 
-</td>
-</tr>
-</table>
+Education
 
-<br/>
+B.E. Mechanical Engineering
+Sri Sairam Engineering College, Chennai · 2023 – 2027
 
----
+CGPA: 8.99 / 10
 
-## 🌸 &nbsp;Tech Stack
+Technical Skills
 
-<div align="center">
+Data & Analytics
 
-**— Data & Analytics —**
+Python SQL Pandas NumPy EDA Excel Google Sheets
 
-![Python](https://img.shields.io/badge/Python-1a0a12?style=flat-square&logo=python&logoColor=f48fb1)
-![SQL](https://img.shields.io/badge/SQL-1a0a12?style=flat-square&logo=postgresql&logoColor=f48fb1)
-![Power BI](https://img.shields.io/badge/Power_BI-1a0a12?style=flat-square&logo=powerbi&logoColor=f48fb1)
-![Excel](https://img.shields.io/badge/Excel-1a0a12?style=flat-square&logo=microsoftexcel&logoColor=f48fb1)
-![Pandas](https://img.shields.io/badge/Pandas-1a0a12?style=flat-square&logo=pandas&logoColor=f48fb1)
-![NumPy](https://img.shields.io/badge/NumPy-1a0a12?style=flat-square&logo=numpy&logoColor=f48fb1)
+Business Intelligence & Visualization
 
-**— AI Engineering —**
+Power BI DAX
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1a0a12?style=flat-square&logo=scikitlearn&logoColor=f48fb1)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-1a0a12?style=flat-square&logo=python&logoColor=f48fb1)
-![Seaborn](https://img.shields.io/badge/Seaborn-1a0a12?style=flat-square&logo=python&logoColor=f48fb1)
-![MATLAB](https://img.shields.io/badge/MATLAB-1a0a12?style=flat-square&logo=mathworks&logoColor=f48fb1)
+AI / Machine Learning
 
-**— Dev & Tools —**
+Machine Learning Forecasting Deep Learning NLP Computer Vision
 
-![Git](https://img.shields.io/badge/Git-1a0a12?style=flat-square&logo=git&logoColor=f48fb1)
-![GitHub](https://img.shields.io/badge/GitHub-1a0a12?style=flat-square&logo=github&logoColor=f48fb1)
-![VS Code](https://img.shields.io/badge/VS_Code-1a0a12?style=flat-square&logo=visualstudiocode&logoColor=f48fb1)
-![Jupyter](https://img.shields.io/badge/Jupyter-1a0a12?style=flat-square&logo=jupyter&logoColor=f48fb1)
-![C++](https://img.shields.io/badge/C++-1a0a12?style=flat-square&logo=cplusplus&logoColor=f48fb1)
+Engineering & Development
 
-</div>
+MATLAB C++ Git GitHub Jupyter Google Colab Docker ROS 2
 
-<br/>
+Energy & Domain Tools
 
----
+Windographer Renewable Energy Analytics Wind Resource Assessment
 
-## 🌸 &nbsp;Achievements
+Certifications
 
-<div align="center">
+Google Data Analytics Professional Certificate
 
-| &nbsp; | Achievement | Year |
-|:---:|---|:---:|
-| 🥇 | **All India Rank 5** — aBAJA SAEINDIA Business Presentation | 2025 |
-| 🏆 | **1st Prize ₹3,000** — MECHGUST 2K26 National Technical Symposium | 2026 |
-| 🎓 | **Google Data Analytics Professional Certificate** — Coursera | 2025 |
-| 🐍 | **OpenEDG Python Professional Certificate** — OpenEDG Institute | 2024 |
-| 📊 | **Microsoft Power BI PL-300** — In Progress | 2025 |
-| ⚡ | **IEEE-HKN Member** — International EE & CS Honour Society | 2025 |
+SQL (Intermediate) — HackerRank
 
-</div>
+OpenEDG Python Institute — Programming with Python
 
-<br/>
+Leadership
 
----
+Role
 
-## 🌸 &nbsp;Leadership
+Organisation
 
-<div align="center">
+Period
 
-| Role | Organisation | Period |
-|---|---|:---:|
-| 🏎️ &nbsp;Team Manager & Advisor *(ex-Captain)* | Sairam Zenith Motors · aBAJA | Sep 2024 – Present |
-| ⚡ &nbsp;Active Member & Organiser | IEEE Eta Kappa Nu · Nu Eta Chapter | Jul 2025 – Present |
-| 🎓 &nbsp;Class Representative | Sri Sairam Engineering College | Jan 2024 – Present |
+🏎️ Team Manager & Advisor (ex-Captain)
 
-</div>
+Sairam Zenith Motors · aBAJA
 
-<br/>
+Sep 2024 – Present
 
----
+⚡ Recording Secretary / Active Member
 
-## 🌸 &nbsp;GitHub Stats
+IEEE Eta Kappa Nu · Nu Eta Chapter
+
+Jul 2025 – Present
+
+🎓 Class Representative
+
+Sri Sairam Engineering College
+
+Jan 2024 – Present
+
+Achievements
+
+Achievement
+
+Year
+
+🥇 All India Rank 5 — aBAJA SAEINDIA Business Presentation
+
+2025
+
+🏆 1st Prize — ₹3,000 — MECHGUST 2K26 National Technical Symposium
+
+2026
+
+🎓 Google Data Analytics Professional Certificate
+
+2025
+
+🐍 OpenEDG Python Professional Certificate
+
+2024
+
+⚡ IEEE-HKN Member — International EE & CS Honour Society
+
+2025
+
+GitHub
 
 <div align="center">
 
@@ -240,36 +209,43 @@ A growing collection of personal projects — dashboards, AI tools, automation s
 
 </div>
 
+<br/>
+
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=khaxx123&theme=dark&background=1a0a12&border=6d1a3a&stroke=6d1a3a&ring=c2185b&fire=f48fb1&currStreakNum=ffffff&sideNums=e0c8d0&currStreakLabel=f48fb1&sideLabels=f48fb1&dates=886070)](https://git.io/streak-stats)
+
 
 </div>
 
-<br/>
+Currently
 
----
+focus = [
+    "Advanced SQL",
+    "Power BI",
+    "AI system design",
+    "Renewable energy analytics"
+]
 
-## 🌸 &nbsp;Currently
+building = [
+    "Hawk3ye",
+    "Wind-power forecasting systems",
+    "Engineering + AI projects"
+]
 
-```python
-learning   = ["Advanced SQL", "Power BI PL-300", "AI system design"]
-building   = ["Hawk3ye 🚁", "vibe coding projects 🎧"]
-listening  = ["lo-fi while debugging", "anything with a good beat at 11pm"]
-open_to    = ["internships", "collabs", "cool AI + data builds"]
-```
-
-<br/>
-
----
+open_to = [
+    "Internships",
+    "Research opportunities",
+    "Technical collaborations",
+    "AI + Data + Engineering projects"
+]
 
 <div align="center">
 
-*Let's build something worth staying up for.*
+Let's build intelligent systems for real-world problems.
 
 <br/>
 
-[![Email](https://img.shields.io/badge/khahini.off.216%40gmail.com-1a0a12?style=for-the-badge&logo=gmail&logoColor=f48fb1)](mailto:khahini.off.216@gmail.com)
+
 
 <br/><br/>
 
