@@ -57,7 +57,7 @@ I'm looking to grow further at the intersection of **data analytics**, **AI engi
 
 ---
 
-## &nbsp;Work Experience
+## &nbsp;Technical Internships
 
 <table width="100%">
 <tr>
@@ -207,7 +207,7 @@ Additional data analytics, machine learning, and automation projects, with code 
 
 ---
 
-## &nbsp;Achievements
+## &nbsp;Certifications
 
 <div align="center">
 
