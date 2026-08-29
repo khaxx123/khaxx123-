@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1200&color=F48FB1&center=true&vCenter=true&width=680&lines=Turning+raw+data+into+decisions+%F0%9F%93%8A;Building+AI-powered+systems+from+scratch+%E2%9A%99%EF%B8%8F;EY+Data+Analyst+Intern+%E2%80%9925+%7C+IEEE-HKN+Member;Pre-Final+Year+%40+Sri+Sairam+Engineering+College)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&pause=1200&color=F48FB1&center=true&vCenter=true&width=680&lines=Turning+raw+data+into+decisions+%F0%9F%93%8A;Building+AI-powered+systems+from+scratch+%E2%9A%99%EF%B8%8F;EY+Data+Analyst+Intern+%E2%80%9925+%7C+IEEE-HKN+Member;Final+Year+%40+Sri+Sairam+Engineering+College)](https://git.io/typing-svg)
 
 <br/>
 
@@ -31,7 +31,7 @@
 | &nbsp;🎯&nbsp; **Focus** &nbsp; | Data Analytics &nbsp;·&nbsp; AI Engineering &nbsp;·&nbsp; Wind Energy Analytics |
 |:---|:---|
 | &nbsp;🚀&nbsp; **Building** &nbsp; | Hawk3ye — AI-driven wind farm preconstruction surveying |
-| &nbsp;🎓&nbsp; **CGPA** &nbsp; | 9.02 / 10 &nbsp;·&nbsp; Department Topper &nbsp;·&nbsp; Sri Sairam Engineering College |
+| &nbsp;🎓&nbsp; **CGPA** &nbsp; | 8.99 / 10 &nbsp;·&nbsp; Department Topper &nbsp;·&nbsp; Sri Sairam Engineering College |
 | &nbsp;📍&nbsp; **Based in** &nbsp; | Chennai, India 🇮🇳 |
 | &nbsp;💌&nbsp; **Open to** &nbsp; | Internships &nbsp;·&nbsp; Research Collaborations &nbsp;·&nbsp; Analytics & AI Roles |
 
@@ -43,11 +43,13 @@
 
 ## &nbsp;About Me
 
-I'm a **pre-final year Mechanical Engineering student** working at the intersection of **data analytics, AI, and renewable energy systems**.
+I'm a **final year Mechanical Engineering student** working at the intersection of **data analytics, AI, and renewable energy systems**.
 
 My focus is on turning raw, messy datasets into clear, decision-ready insights — whether that's building data-quality pipelines, forecasting models, or dashboards that hold up under real-world scrutiny.
 
-I interned at **EY**, analysing multi-state renewable energy datasets, and contributed to research at **NIT Tiruchirappalli**. I currently lead **Hawk3ye**, an AI-driven drone surveying system for wind farm site assessment, and captained the **first all-women autonomous vehicle team** at aBAJA SAEINDIA 2025 to an **All India Rank 5**.
+I most recently interned as a **Wind Resource Assessment & Data Analytics Intern at Fourth Partner Energy**, building an IEC-aligned data-quality pipeline to validate 124K+ met-mast sensor records. I've also interned at **EY**, analysing multi-state renewable energy datasets, and contributed to research at **NIT Tiruchirappalli**. I currently lead **Hawk3ye**, an AI-driven drone surveying system for wind farm site assessment, and captained the **first all-women autonomous vehicle team** at aBAJA SAEINDIA 2025 to an **All India Rank 5**.
+
+My research on **deep learning-based wind power forecasting** — a CNN-LSTM model that reduced forecast error by 18–23% over baseline — was presented at the **IEEE HKN International Conference 2026**.
 
 I'm looking to grow further at the intersection of **data analytics**, **AI engineering**, and **energy systems**.
 
@@ -61,6 +63,18 @@ I'm looking to grow further at the intersection of **data analytics**, **AI engi
 <tr>
 <td width="50%" valign="top">
 
+#### 🌬️ &nbsp;Fourth Partner Energy Pvt. Ltd. · Chennai
+**Wind Resource Assessment & Data Analytics Intern** &nbsp;|&nbsp; `Jun – Jul 2026`
+
+- Built an **IEC-aligned data-quality pipeline** to validate 124K+ met-mast sensor records at 10-minute resolution
+- Analysed turbine blade and generator performance across **3 rotor types** to support turbine selection
+- Used Windographer and spreadsheet analysis for energy-yield and site-suitability assessment of the **50 MW Ramankoppa and Amreli projects**
+
+`Python` &nbsp;`Windographer` &nbsp;`Data QC` &nbsp;`Wind Resource Assessment`
+
+</td>
+<td width="50%" valign="top">
+
 #### 🏢 &nbsp;EY (Ernst & Young) · Delhi
 **Data Analyst Intern** &nbsp;|&nbsp; `Jun – Aug 2025`
 
@@ -71,6 +85,8 @@ I'm looking to grow further at the intersection of **data analytics**, **AI engi
 `Python` &nbsp;`Excel` &nbsp;`Power BI` &nbsp;`Data Modeling`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 🏛️ &nbsp;NIT Tiruchirappalli · Remote
@@ -81,6 +97,9 @@ I'm looking to grow further at the intersection of **data analytics**, **AI engi
 - Published reproducible codebase on GitHub
 
 `Python` &nbsp;`Scikit-learn` &nbsp;`Pandas` &nbsp;`Data Pipelines`
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
