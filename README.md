@@ -67,7 +67,7 @@ I believe the future of energy lies in combining engineering fundamentals with i
 <td width="100%" valign="top">
 
 ### 🌬️ Envision Energy
-**Incoming Intern** | `December 2026 – Present`
+**Intern** | `December 2026 – Present`
 
 Beginning a new professional journey with Envision Energy, expanding my exposure to the wind energy industry.
 
@@ -83,7 +83,7 @@ Beginning a new professional journey with Envision Energy, expanding my exposure
 <td width="100%" valign="top">
 
 ### 🌪️ Fourth Partner Energy Pvt. Ltd.
-**Wind Data Analyst Intern** | `2026`
+**Intern** | `2026`
 
 - Worked with wind data and met-mast datasets for wind resource assessment.
 - Developed data validation and quality-control workflows.
@@ -126,7 +126,21 @@ Beginning a new professional journey with Envision Energy, expanding my exposure
 </table>
 
 ---
+## 🌬️ Research & Academic Work
 
+### Deep Learning-Based Short-Term Wind Power Forecasting: Addressing Intermittency and Enhancing Grid Integration in India
+
+**IEEE-HKN 2026 | Paper Reference: #8717**
+
+- **Research Domain:** Renewable Energy, Deep Learning, Time-Series Forecasting
+- **Research Focus:** Exploring deep learning-based approaches for short-term wind power forecasting to address intermittency and enhance renewable energy grid integration in India.
+- **Data Sources:** Numerical Weather Prediction (NWP) and SCADA data.
+- **Model Architecture:** CNN-LSTM-based approach for feature extraction and temporal pattern learning.
+- **Key Objective:** Investigating data-driven forecasting techniques to improve wind power prediction and support reliable grid integration.
+
+**Research Status:** Abstract accepted for the IEEE-HKN 2026 full-paper submission process. The paper remains unpublished and was not presented at the conference due to academic commitments.
+
+------
 ## Featured Projects
 
 ### 🚁 Hawk3ye — Drone-Based Wind Farm Site Assessment
