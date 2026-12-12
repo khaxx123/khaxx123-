@@ -27,8 +27,8 @@
 
 | | |
 |:---|:---|
-| 🌬️ **Current Chapter** | Incoming Intern at **Envision Energy** |
-| 📍 **Professional Locations** | Bengaluru & Chennai, India |
+| 🌬️ **Current Chapter** | Intern at **Envision Energy** |
+| 📍 **Professional Locations** | Bengaluru & Chennai |
 | 🎯 **Focus Areas** | Wind Resource Assessment · Renewable Energy Analytics · AI/ML |
 | 🚀 **Building** | Hawk3ye – Drone-based Wind Farm Site Assessment |
 | 🎓 **Education** | Final-Year B.E. Mechanical Engineering |
